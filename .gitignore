@@ -1,0 +1,54 @@
+# ── Build output ──────────────────────────────────────────────────────────────
+bin/
+obj/
+
+# ── Visual Studio ─────────────────────────────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ── ASP.NET Core ─────────────────────────────────────────────────────────────
+# User Secrets (JWT key stored here — never commit)
+**/Properties/launchSettings.json
+
+# Published output
+publish/
+*.pubxml
+*.pubxml.user
+
+# ── Sensitive config ──────────────────────────────────────────────────────────
+# Keep appsettings.json but ignore environment overrides with real secrets
+appsettings.Production.json
+appsettings.Staging.json
+secrets.json
+
+# ── Uploaded files ────────────────────────────────────────────────────────────
+wwwroot/CustomerImages/*
+wwwroot/Images/*
+# Keep the folders themselves
+!wwwroot/CustomerImages/.gitkeep
+!wwwroot/Images/.gitkeep
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Rider / JetBrains ─────────────────────────────────────────────────────────
+.idea/
+*.sln.iml
+
+# ── NuGet ─────────────────────────────────────────────────────────────────────
+*.nupkg
+.nuget/
+packages/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test results ──────────────────────────────────────────────────────────────
+TestResults/
+coverage/
